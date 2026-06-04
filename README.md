@@ -85,17 +85,21 @@ Example:
 
 ## 📷 Screenshots
 
-### Frequent Itemsets
+### Dashboard
 
-(Add Screenshot Here)
+![Dashboard](screenshots/dashboard.png)
+
+### Analysis Summary 
+
+![Analysis Summary](screenshots/analysis-summary.png)
 
 ### Association Rules Output
 
-(Add Screenshot Here)
+![Association Rules](screenshots/association-rules.png)
 
-### Visualizations
+### Analytics
 
-(Add Screenshot Here)
+![Analytics](screenshots/analytics.png)
 
 ## ▶️ How to Run the Project
 

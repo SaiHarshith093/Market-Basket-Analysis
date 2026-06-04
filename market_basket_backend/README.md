@@ -78,6 +78,6 @@ A sample CSV file is provided in `data/sample_transactions.csv` for testing.
 
 ## Team Members
 
-- 23BQ1A05A5
-- 23BQ1A05A0
-- 23BQ1A05A9
+- 23BQ1A05F0
+- 23BQ1A05I3
+- 23BQ1A05H8

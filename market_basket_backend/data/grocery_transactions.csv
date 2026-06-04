@@ -1,0 +1,181 @@
+transaction_id,customer_id,items
+1,CUST002,"Tea,Sugar,Milk,Biscuits"
+2,CUST003,"Wheat Flour,Oil,Salt"
+3,CUST004,"Eggs,Bread,Butter"
+4,CUST005,"Eggs,Bread,Butter,Capsicum"
+5,CUST006,"Rice,Wheat Flour,Oil,Pulses,Salt"
+6,CUST007,"Bread,Mangoes"
+7,CUST008,"Milk,Bread,Eggs"
+8,CUST009,Eggs
+9,CUST010,"Paneer,Curd,Milk,Sugar"
+10,CUST011,"Tea,Coffee,Sugar,Milk"
+11,CUST012,"Ketchup,Pickle,Biscuits,Cookies,Cake"
+12,CUST013,"Milk,Cornflakes,Bananas,Soft Drink"
+13,CUST014,Nuts
+14,CUST015,"Buns,Ketchup,Cheese,Wheat Flour"
+15,CUST016,"Milk,Bread,Butter,Cheese,Yogurt"
+16,CUST017,"Milk,Cornflakes,Bananas"
+17,CUST018,"Soap,Shampoo,Toothpaste,Sugar"
+18,CUST019,"Onions,Tomatoes,Potatoes,Carrots"
+19,CUST020,Chocolates
+20,CUST001,"Milk,Cornflakes,Bananas,Grapes"
+21,CUST002,"Nuts,Namkeen,Shampoo,Hand Wash"
+22,CUST003,"Detergent,Hand Wash,Soap"
+23,CUST004,Milk
+24,CUST005,"Ketchup,Honey"
+25,CUST006,"Soft Drink,Tea,Coffee"
+26,CUST007,"Tea,Sugar"
+27,CUST008,"Biscuits,Cookies,Cake"
+28,CUST009,"Apples,Bananas,Oranges"
+29,CUST010,"Detergent,Hand Wash,Soap"
+30,CUST011,"Salt,Oil,Wheat Flour"
+31,CUST012,"Biscuits,Tea,Namkeen"
+32,CUST013,"Tomatoes,Capsicum"
+33,CUST014,"Popcorn,Milk"
+34,CUST015,"Milk,Cornflakes,Bananas"
+35,CUST016,"Wheat Flour,Oil,Salt,Carrots"
+36,CUST017,"Salt,Sugar,Wheat Flour"
+37,CUST018,"Oil,Pulses"
+38,CUST019,Eggs
+39,CUST020,"Milk,Cornflakes,Bananas"
+40,CUST001,"Onions,Tomatoes,Potatoes,Carrots"
+41,CUST002,"Bread,Butter,Jam,Cheese"
+42,CUST003,Pickle
+43,CUST004,"Milk,Bread,Eggs,Butter,Cheese"
+44,CUST005,"Chips,Carrots"
+45,CUST006,Cake
+46,CUST007,Bread
+47,CUST008,"Onions,Tomatoes,Potatoes,Ketchup"
+48,CUST009,"Onions,Tomatoes,Potatoes,Coffee"
+49,CUST010,"Wheat Flour,Oil,Salt"
+50,CUST011,"Soap,Shampoo,Toothpaste"
+51,CUST012,"Onions,Tomatoes,Potatoes,Bananas"
+52,CUST013,Nuts
+53,CUST014,"Milk,Bread,Eggs,Butter,Cheese"
+54,CUST015,Grapes
+55,CUST016,"Tea,Sugar"
+56,CUST017,"Soft Drink,Chocolates"
+57,CUST018,"Bread,Butter,Jam"
+58,CUST019,"Ice Cream,Soft Drink,Chips,Mangoes"
+59,CUST020,"Eggs,Capsicum"
+60,CUST001,"Chocolates,Chips,Juice,Paneer"
+61,CUST002,"Soap,Shampoo,Toothpaste"
+62,CUST003,"Milk,Yogurt,Cheese"
+63,CUST004,Potatoes
+64,CUST005,"Ketchup,Sauce,Pickle"
+65,CUST006,"Paneer,Curd"
+66,CUST007,Honey
+67,CUST008,"Tea,Coffee,Sugar,Milk"
+68,CUST009,"Salt,Pulses,Energy Drink,Tea,Juice"
+69,CUST010,"Bread,Biscuits,Energy Drink,Coffee,Soft Drink"
+70,CUST011,"Milk,Bread,Eggs,Butter,Cheese"
+71,CUST012,"Detergent,Hand Wash,Soap"
+72,CUST013,"Bread,Butter,Jam,Tomatoes"
+73,CUST014,"Butter,Cheese"
+74,CUST015,"Milk,Bread"
+75,CUST016,"Milk,Bread,Eggs,Frozen Peas"
+76,CUST017,"Spinach,Onions,Carrots"
+77,CUST018,"Ketchup,Sauce,Pickle"
+78,CUST019,Capsicum
+79,CUST020,"Onions,Tomatoes,Potatoes"
+80,CUST001,Bread
+81,CUST002,"Soap,Shampoo,Toothpaste"
+82,CUST003,Bananas
+83,CUST004,"Paneer,Curd,Milk"
+84,CUST005,"Soap,Shampoo,Toothpaste"
+85,CUST006,Grapes
+86,CUST007,"Tea,Sugar"
+87,CUST008,Namkeen
+88,CUST009,"Milk,Bread,Butter,Cheese,Yogurt"
+89,CUST010,"Spinach,Potatoes,Tomatoes,Oranges"
+90,CUST011,"Detergent,Hand Wash,Soap"
+91,CUST012,"Ice Cream,Soft Drink,Chips"
+92,CUST013,"Bananas,Oranges,Apples"
+93,CUST014,"Milk,Bread,Eggs"
+94,CUST015,"Tomatoes,Potatoes"
+95,CUST016,"Rice,Pulses,Oil"
+96,CUST017,"Ketchup,Sauce,Pickle"
+97,CUST018,"Apples,Bananas,Oranges"
+98,CUST019,"Namkeen,Pickle,Biscuits"
+99,CUST020,"Oranges,Bananas,Paneer,Curd"
+100,CUST001,"Tea,Sugar"
+101,CUST002,Ice Cream
+102,CUST003,"Biscuits,Cookies"
+103,CUST004,"Soap,Shampoo,Toothpaste"
+104,CUST005,"Rice,Wheat Flour,Oil,Pulses,Salt,Cheese"
+105,CUST006,Chips
+106,CUST007,"Grapes,Mangoes,Bananas,Namkeen"
+107,CUST008,"Milk,Bread,Eggs"
+108,CUST009,Bananas
+109,CUST010,"Yogurt,Nuts"
+110,CUST011,"Ice Cream,Soft Drink,Chips"
+111,CUST012,"Jam,Toothpaste,Shampoo"
+112,CUST013,"Sauce,Pickle,Honey,Toothpaste"
+113,CUST014,"Paneer,Curd,Milk"
+114,CUST015,"Wheat Flour,Oil,Salt,Sugar"
+115,CUST016,"Milk,Bread,Eggs,Butter,Cheese,Oil"
+116,CUST017,"Tea,Sugar"
+117,CUST018,Bread
+118,CUST019,"Apples,Oranges"
+119,CUST020,"Namkeen,Pickle,Biscuits"
+120,CUST001,"Sauce,Pickle,Nuts,Chips"
+121,CUST002,Milk
+122,CUST003,Jam
+123,CUST004,"Tea,Sugar,Milk,Biscuits,Tomatoes"
+124,CUST005,"Tea,Sugar,Chips"
+125,CUST006,"Milk,Bread,Eggs,Butter,Cheese"
+126,CUST007,"Namkeen,Pickle,Biscuits"
+127,CUST008,"Rice,Salt,Cookies"
+128,CUST009,"Milk,Cornflakes,Bananas"
+129,CUST010,"Tea,Sugar,Milk,Biscuits"
+130,CUST011,"Tea,Sugar,Milk,Biscuits"
+131,CUST012,Chips
+132,CUST013,"Milk,Bread,Eggs,Butter,Cheese"
+133,CUST014,"Buns,Ketchup,Cheese,Soap"
+134,CUST015,"Tea,Energy Drink"
+135,CUST016,"Mangoes,Namkeen,Chips,Chocolates"
+136,CUST017,"Paneer,Yogurt"
+137,CUST018,"Milk,Cornflakes,Bananas"
+138,CUST019,Bread
+139,CUST020,"Buns,Ketchup,Cheese"
+140,CUST001,Mangoes
+141,CUST002,"Jam,Pickle,Shampoo,Soap"
+142,CUST003,"Milk,Bread,Potatoes"
+143,CUST004,"Namkeen,Pickle,Biscuits"
+144,CUST005,"Ice Cream,Soft Drink,Chips,Juice"
+145,CUST006,"Detergent,Hand Wash,Soap"
+146,CUST007,"Sauce,Ketchup,Jam,Yogurt,Curd,Butter"
+147,CUST008,Soft Drink
+148,CUST009,"Apples,Bananas,Oranges,Frozen Peas"
+149,CUST010,"Buns,Ketchup,Cheese"
+150,CUST011,Eggs
+151,CUST012,"Tea,Coffee,Sugar,Milk"
+152,CUST013,"Detergent,Hand Wash,Soap,Ketchup"
+153,CUST014,"Rice,Pulses,Oil"
+154,CUST015,Nuts
+155,CUST016,Eggs
+156,CUST017,Pulses
+157,CUST018,"Milk,Bread,Eggs"
+158,CUST019,"Coffee,Sugar,Milk"
+159,CUST020,"Wheat Flour,Oil,Salt"
+160,CUST001,"Cheese,Yogurt,Paneer"
+161,CUST002,"Chocolates,Chips,Juice"
+162,CUST003,"Chips,Paneer"
+163,CUST004,"Milk,Cornflakes,Bananas"
+164,CUST005,"Chips,Soft Drink,Cookies,Grapes"
+165,CUST006,Popcorn
+166,CUST007,"Jam,Honey"
+167,CUST008,Eggs
+168,CUST009,"Onions,Tomatoes,Potatoes"
+169,CUST010,"Milk,Bread,Eggs,Butter,Cheese"
+170,CUST011,"Soap,Shampoo,Toothpaste,Paneer"
+171,CUST012,Bread
+172,CUST013,"Apples,Bananas,Oranges,Chocolates"
+173,CUST014,"Tea,Sugar,Soft Drink"
+174,CUST015,Mangoes
+175,CUST016,"Chips,Soft Drink,Cookies"
+176,CUST017,Cheese
+177,CUST018,"Apples,Bananas,Oranges"
+178,CUST019,"Ketchup,Sauce,Pickle"
+179,CUST020,"Soap,Detergent,Toothpaste,Biscuits,Cookies"
+180,CUST001,"Onions,Tomatoes,Potatoes,Carrots"
